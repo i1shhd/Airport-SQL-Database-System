@@ -1,5 +1,4 @@
-# Airport-SQL-Database-System
-A relational database system developed using Oracle SQL and PL/SQL to manage airport operations. The project demonstrates database design, normalization, relational modeling, constraints, triggers, and SQL querying through a realistic airport management scenario.
+# Airport-SQL-Database-System A relational database system developed using Oracle SQL and PL/SQL to manage airport operations. The project demonstrates database design, normalization, relational modeling, constraints, triggers, and SQL querying through a realistic airport management scenario.
 
 ## Entity Relationship Diagram
 
